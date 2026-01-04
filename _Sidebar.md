@@ -5,6 +5,6 @@
 
 **Getting started on windows**
 
-*[System requirements]()
+*[System requirements](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/System-Requirements)
 *[Installation & set up]()
 *[Setting up the Database]()
