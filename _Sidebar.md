@@ -8,4 +8,4 @@
 * [System requirements](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/System-Requirements)
 * [Installation & set up](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Installations-and-Setup)
 * [Setting up the Database](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Database-Setup)
-
+* [Running the Application Locally]()
