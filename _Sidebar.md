@@ -9,3 +9,11 @@
 * [Installation & set up](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Installations-and-Setup)
 * [Setting up the Database](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Database-Setup)
 * [Running the Application Locally](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Running-the-Application-Locally)
+
+**User Guide**
+* [LogIn/SignUp]()
+* [Managing "Pockets"]()
+* [Categories & Tags]()
+* [Notifications & Alerts]()
+
+
