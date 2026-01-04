@@ -1,7 +1,7 @@
 **Wiki**
 
 
-*[Home](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki)
+*[Home](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Personal-Budget-&-Expense-tracker)
 
 **Getting started on windows**
 
