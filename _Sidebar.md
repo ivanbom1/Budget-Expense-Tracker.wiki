@@ -11,7 +11,7 @@
 * [Running the Application Locally](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Running-the-Application-Locally)
 
 **User Guide**
-* [LogIn/SignUp]()
+* [Login/SignUp](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Login-&-Sign-up)
 * [Managing "Pockets"]()
 * [Categories & Tags]()
 * [Notifications & Alerts]()
