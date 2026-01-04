@@ -1,5 +1,5 @@
 # Sign Up page
-<img width="1841" height="1105" alt="image" src="https://github.com/user-attachments/assets/1bcce681-6273-451a-9655-1b82fac91b83" />
+<img width="635" height="861" alt="image" src="https://github.com/user-attachments/assets/fbb4ea67-1c6b-4c23-8311-7f6d19d5a79b" />
 
 ## Register with:
 * username
@@ -7,8 +7,10 @@
 * password
 
 # Login page
-<img width="1848" height="1084" alt="image" src="https://github.com/user-attachments/assets/f104892f-bb96-440a-9e88-4c4d878c2cfe" />
+<img width="618" height="784" alt="image" src="https://github.com/user-attachments/assets/bdc81917-4a07-43f7-af1c-72f1ba1cadfa" />
 
 ## Login With:
 * username
 * password
+
+After Logging in you get into Personal Dashboard
