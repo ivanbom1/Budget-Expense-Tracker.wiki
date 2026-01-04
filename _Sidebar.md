@@ -1,8 +1,10 @@
-**## System Requirements**
+**Wiki**
 
-* Python: 3.9 or higher
-* pip: Latest version recommended
-* Git: For cloning the repository
-* Operating System: Windows, macOS, or Linux
-* Browser: Any modern browser (Chrome, Firefox, Edge)
-* Optional but recommended: Virtual environment tool (venv or virtualenv)
+
+*[Home](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki)
+
+**Getting started on windows**
+
+*[System requirements]()
+*[Installation & set up]()
+*[Setting up the Database]()
