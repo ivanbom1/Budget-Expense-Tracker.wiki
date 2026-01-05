@@ -1,4 +1,4 @@
-## OVERVIEW
+# OVERVIEW
 The **User model** represents application users and encapsulates all database operations related to user accounts.
 It follows a model-layer pattern where database access logic is centralised and reusable across services and routes.
 This model interacts with PostgreSQL through a custom Database helper class and handles user creation, retrieval, updates, deletion, and authentication-related operations.
