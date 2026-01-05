@@ -69,12 +69,12 @@ Returns True after successful deletion.
 
 ##Methods
 
-###1. count()
+### 1. count()
 
 Returns the total number of users in the database.
 Useful for admin dashboards or sanity checks.
 
-###2. to_dict()
+### 2. to_dict()
 
 Converts a User object into a dictionary.
 Used for JSON responses or API outputs.
