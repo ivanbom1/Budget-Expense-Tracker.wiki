@@ -14,20 +14,20 @@ generate_password_hash, check_password_hash: Used to securely hash and verify us
 
 ***
 ## User Retrieval Methods
-###1. find_all()
+### 1. find_all()
 
 Fetches all users from the database.
 Converts each database row into a User object.
 Returns an empty list if no users exist.
 
-###2. find_by_id(user_id)
+### 2. find_by_id(user_id)
 
 Retrieves a single user by ID.
 Returns None if the user does not exist.
 
-###3. find_by_email(email)
-###4. find_by_username(username)
-###5. getByUsername(username)
+### 3. find_by_email(email)
+### 4. find_by_username(username)
+### 5. getByUsername(username)
 
 Used to fetch users by unique fields.
 Helpful for validation during registration and login.
