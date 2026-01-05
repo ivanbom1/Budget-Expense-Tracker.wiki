@@ -67,7 +67,7 @@ Returns True after successful deletion.
 ***
 
 
-##Methods
+## Methods
 
 ### 1. count()
 
