@@ -48,6 +48,8 @@ database operations to the User model, keeping controllers clean and maintainabl
 - Prevents user creation if required data is missing.
 - Delegates secure user creation to `User.create(data)`.
 - Returns the created user object or `None` if validation fails.
+<img width="1464" height="497" alt="image" src="https://github.com/user-attachments/assets/c19671b4-0437-45e5-8c79-97e8aa822a5b" />
+
 
 ---
 
@@ -58,6 +60,8 @@ database operations to the User model, keeping controllers clean and maintainabl
 - Delegates update logic to `User.update(user_id, data)`.
 - Returns the updated user object.
 - Returns `None` if the user does not exist or an error occurs.
+<img width="975" height="446" alt="image" src="https://github.com/user-attachments/assets/222f0169-2754-406e-a289-a04bd43c6f06" />
+
 
 ---
 
@@ -67,6 +71,8 @@ database operations to the User model, keeping controllers clean and maintainabl
 - Deletes a user record using the user ID.
 - Delegates deletion to `User.delete(user_id)`.
 - Returns `True` on success or `None` if an error occurs.
+<img width="871" height="285" alt="image" src="https://github.com/user-attachments/assets/c4335c1b-67af-4915-b6e3-d8f8677f25ce" />
+
 
 ---
 
