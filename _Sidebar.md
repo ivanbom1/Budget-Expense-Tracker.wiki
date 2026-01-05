@@ -21,3 +21,6 @@
 * [Backend Architecture Overview](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Backend-Architecture-Overview)
 
 ## **Codebase Documentation**
+* [Repository Structure](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Repository-Structure)
+* [Frontend Code Explanation](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Frontend-Code-Structure)
+* [Backend Code Explanation]()
