@@ -17,4 +17,4 @@
 * [Notifications & Alerts]()
 
 **Technical Documentation**
-[Project Architecture](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Architecture-Overview)
+* [Project Architecture](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Architecture-Overview)
