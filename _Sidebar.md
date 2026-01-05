@@ -12,7 +12,7 @@
 
 **User Guide**
 * [Login/SignUp](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Login-&-Sign-up)
-* [Managing "Pockets"]()
+* [Managing "Pockets"](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Pocket-Management)
 * [Categories & Tags]()
 * [Notifications & Alerts]()
 
