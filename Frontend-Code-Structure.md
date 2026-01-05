@@ -13,7 +13,7 @@ Flow:
 3. app.py → auth() function validates credentials
 4. Makes HTTP request to backend API (http://127.0.0.1:5000/users/username/{username})
 5. If credentials match, stores user_id and username in Flask session
-6. Redirects to /dashboard
+6. Redirects to **/dashboard**
 
 
 ### Error Handling: Displays error message if login fails (invalid username/password)
@@ -23,10 +23,10 @@ Route: **/dashboard** (protected by @login_required)
 
 Flow:
 1. User must be authenticated (checked by decorator)
-2. Flask fetches pockets: GET /users/{user_id}/pockets from backend
+2. Flask fetches pockets: GET **/users/{user_id}/pockets** from backend
 3. Renders pocket grid with all user's pockets
-4. Each pocket card is clickable link to /pocket/{pocket_id}
-5. Create pocket form at top sends POST to /pocket/create
+4. Each pocket card is clickable link to **/pocket/{pocket_id**}
+5. Create pocket form at top sends POST to **/pocket/create**
 
 Components Used:
 * Sidebar (navigation)
@@ -39,8 +39,8 @@ Route: **/pocket/{pocket_id}** (protected)
 Flow:
 1. Fetches single pocket from backend
 2. Displays edit form with pocket name, goal, balance, currency
-3. PUT request to /pocket/{pocket_id}/update on form submit
-4. DELETE button sends POST to /pocket/{pocket_id}/delete
+3. PUT request to **/pocket/{pocket_id}/** update on form submit
+4. DELETE button sends POST to **/pocket/{pocket_id}/** delete
 
 
 ## Session Management
@@ -50,7 +50,7 @@ User Login → Flask Session Created
 └─ @login_required decorator checks this on every protected route
 
 User logs out → Session cleared
-└─ Redirects to /auth
+└─ Redirects to **/auth**
 
 ## Template Rendering with Jinja2
 Flask app.py → render_template('dashboard.html', pockets=pockets, error=error)
