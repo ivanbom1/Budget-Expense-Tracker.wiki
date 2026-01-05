@@ -12,7 +12,7 @@ Location: Should be saved in your templates/ folder
 
 Main Parts
 1. HTML Structure
-<img width="782" height="862" alt="Screenshot 2026-01-05 005017" src="https://github.com/user-attachments/assets/b3c792c2-2ff0-4979-bce3-8ffebcebc5ae" />
+<img width="618" height="784" alt="image" src="https://github.com/user-attachments/assets/bdc81917-4a07-43f7-af1c-72f1ba1cadfa" />
 
 2. CSS Styling
 Main Elements
