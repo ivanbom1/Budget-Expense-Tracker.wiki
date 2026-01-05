@@ -58,51 +58,6 @@ if __name__ == '__main__':
 
 ## 2. Routes Layer
 
-### userRoutes.py - Endpoint Definitions
-
-```python
-from flask import Blueprint
-from back_end.controllers.userController import UserController
-
-user_routes = Blueprint("user_routes", __name__)
-
-# GET /users/{id}
-@user_routes.route("/<int:user_id>", methods=["GET"])
-def get_user(user_id):
-    return UserController.get_user(user_id)
-
-# POST /users/
-@user_routes.route("/", methods=["POST"])
-def create_user():
-    return UserController.create_user()
-
-# GET /users/username/{username}
-@user_routes.route("/username/<username>", methods=["GET"])
-def get_user_by_username(username):
-    return UserController.get_user_by_username(username)
-
-# PUT /users/{id}
-@user_routes.route("/<int:user_id>", methods=["PUT"])
-def update_user(user_id):
-    return UserController.update_user(user_id)
-
-# DELETE /users/{id}
-@user_routes.route("/<int:user_id>", methods=["DELETE"])
-def delete_user(user_id):
-    return UserController.delete_user(user_id)
-```
-
-**How it works**:
-- `@user_routes.route()` decorator maps URL to function
-- `<int:user_id>` = URL parameter (converted to integer)
-- `<username>` = URL parameter (string)
-- Function name doesn't matter; route path matters
-- Each route calls corresponding controller method
-
-**Important Note**: 
-- `/username/<username>` MUST come BEFORE `/<int:user_id>`
-- Otherwise Flask tries to match "username" as an integer and fails
-
 ### pocketRoutes.py - Nested Routes
 
 ```python
