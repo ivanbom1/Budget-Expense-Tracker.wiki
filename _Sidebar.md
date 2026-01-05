@@ -23,4 +23,9 @@
 ## **Codebase Documentation**
 * [Repository Structure](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Repository-Structure)
 * [Frontend Code Explanation](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/Frontend-Code-Structure)
-* [Backend Code Explanation]()
+* Backend Code Explanation:
+  * [userModel.py](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/userModel-overview)
+  * [userService.py](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/userService-Overview)
+  * [userController.py](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/User-Controller-Documentation)
+  * [userRoutes.py]()
+  * [app.py & pockets](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/App-&-Pocket)
