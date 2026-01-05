@@ -27,5 +27,5 @@
   * [userModel.py](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/userModel-overview)
   * [userService.py](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/userService-Overview)
   * [userController.py](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/User-Controller-Documentation)
-  * [userRoutes.py]()
+  * [userRoutes.py](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/userRoutes.py)
   * [app.py & pockets](https://github.com/ivanbom1/Budget-Expense-Tracker/wiki/App-&-Pocket)
